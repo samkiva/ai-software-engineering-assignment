@@ -32,12 +32,12 @@
 - [x] Create visualizations
 - [x] Screenshots
 
-## 🤔 Phase 6: Part 3 - Ethics (1 hr) - NEXT
-- [ ] Identify biases (minimum 3)
-- [ ] IBM AIF360 explanation
-- [ ] Mitigation strategies
+## 🤔 Phase 6: Part 3 - Ethics (1 hr) - COMPLETE
+- [x] Identify biases (minimum 3)
+- [x] IBM AIF360 explanation
+- [x] Mitigation strategies
 
-## 🌟 Phase 7: Bonus (30 min) - OPTIONAL
+## 🌟 Phase 7: Bonus (30 min) - NEXT
 - [ ] AI tool proposal
 
 ## 📄 Phase 8: PDF Report (2 hrs)
