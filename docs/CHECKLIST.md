@@ -24,15 +24,15 @@
 - [x] Capture results (screenshot)
 - [x] 150-word summary
 
-## 📊 Phase 5: Part 2 - Task 3 (1.5 hrs) - NEXT
-- [ ] Load dataset
-- [ ] Preprocess data
-- [ ] Train Random Forest
-- [ ] Evaluate (Accuracy, F1-score)
-- [ ] Create visualizations
-- [ ] Screenshots
+## 📊 Phase 5: Part 2 - Task 3 (1.5 hrs) - COMPLETE
+- [x] Load dataset
+- [x] Preprocess data
+- [x] Train Random Forest
+- [x] Evaluate (Accuracy, F1-score)
+- [x] Create visualizations
+- [x] Screenshots
 
-## 🤔 Phase 6: Part 3 - Ethics (1 hr)
+## 🤔 Phase 6: Part 3 - Ethics (1 hr) - NEXT
 - [ ] Identify biases (minimum 3)
 - [ ] IBM AIF360 explanation
 - [ ] Mitigation strategies
