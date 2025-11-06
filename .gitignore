@@ -22,3 +22,4 @@ Thumbs.db
 *.log
 test_results.json
 *.tmp
+*.mp4
