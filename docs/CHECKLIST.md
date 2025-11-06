@@ -37,10 +37,10 @@
 - [x] IBM AIF360 explanation
 - [x] Mitigation strategies
 
-## 🌟 Phase 7: Bonus (30 min) - NEXT
-- [ ] AI tool proposal
+## 🌟 Phase 7: Bonus (30 min) - COMPLETE
+- [x] AI tool proposal
 
-## 📄 Phase 8: PDF Report (2 hrs)
+## 📄 Phase 8: PDF Report (2 hrs) - NEXT
 - [ ] Compile all sections
 - [ ] Format document
 - [ ] Add screenshots
