@@ -42,3 +42,4 @@ jupyter notebook part2_practical/task3_predictive_analytics/
 - [x] Code (GitHub)
 - [ ] Report (PDF)
 - [ ] Video (3 min)
+# ai-software-engineering-assignment
